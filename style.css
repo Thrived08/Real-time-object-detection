@@ -1,0 +1,26 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+.container{
+position:relative;
+width:640px;
+margin:auto;
+}
+
+video, canvas{
+position:absolute;
+left:0;
+top:0;
+}
+
+canvas{
+pointer-events:none;
+}
+
+#objects{
+margin-top:10px;
+font-size:18px;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Object Detection System</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Object Detection</h1>
+
+<div class="container">
+<video id="video" autoplay playsinline></video>
+<canvas id="canvas"></canvas>
+</div>
+
+<h2>Detected Objects</h2>
+<div id="objects"></div>
+
+<button onclick="capture()">Capture Screenshot</button>
+
+<br><br>
+
+<img id="snapshot">
+
+<script src="script.js"></script>
+
+</body>
+</html>
